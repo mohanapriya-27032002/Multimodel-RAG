@@ -1,0 +1,9 @@
+moviepy==1.0.5
+pytube==12.1.0
+SpeechRecognition==3.8.1
+pillow==10.0.0
+python-dotenv==1.0.0
+matplotlib==3.8.0
+# Note: moviepy requires FFmpeg to be installed and available on PATH
+# On Windows, download FFmpeg from https://ffmpeg.org/ or use choco/scoop
+# If using conda, prefer installing ffmpeg via conda-forge

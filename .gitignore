@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+ENV/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Lancedb / data
+lancedb_multimodal/
+extracted_images/
+video_data/
+mixed_data/
+
+# Audio/video
+*.mp4
+*.wav
+
+# Sensitive files
+.env
+
+# pip
+pip-log.txt
+
+# pytest cache
+.pytest_cache/
